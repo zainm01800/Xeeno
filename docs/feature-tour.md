@@ -1,33 +1,30 @@
 # Feature tour
 
-[Back to Zeno](../README.md) · [Get started](start-here.md)
-
-## Today
-Ask anything, see what needs you and what finished, and open pinned tools.
-
-![Today](../screenshots/today.png)
-
-## Orbit
-One conversation, by typing or voice. **Now** shows work in progress; **What Orbit knows** lets you check and switch off what it uses.
-
-![Orbit](../screenshots/orbit.png)
+[Back to Xeeno](../README.md) · [Get started](start-here.md)
 
 ## Chats
-Questions, comparisons and drafts. Save useful answers to Notes.
+Questions, comparisons and drafts. Switch AI part way through and the chat carries on.
 
-![Chat](../screenshots/chat.png)
+<picture><source srcset="../screenshots/van-dark.webp" media="(prefers-color-scheme: dark)"><img src="../screenshots/van-light.webp" alt="A chat comparing three vans"></picture>
 
 ## Projects
-Work with a folder on your Mac. Zeno shows its thinking and short updates as it goes, and you choose whether it only plans or can edit files.
+Work with a folder on your Mac. See the page beside the chat, point at something to change it, and undo any of it.
 
-![Project](../screenshots/project.png)
+<picture><source srcset="../screenshots/page-dark.webp" media="(prefers-color-scheme: dark)"><img src="../screenshots/page-light.webp" alt="A project chat with the page open beside it"></picture>
 
-## Jobs and automations
-A **job** runs when you give it work. An **automation** runs on a schedule while Zeno is open and your Mac is awake. Starter routines are off until you switch them on.
+## Jobs
+Say it once and it runs on time while Xeeno is open and your Mac is awake.
 
-![Jobs](../screenshots/jobs.png)
+<picture><source srcset="../screenshots/jobs-dark.webp" media="(prefers-color-scheme: dark)"><img src="../screenshots/jobs-light.webp" alt="The list of jobs"></picture>
 
-## Tools
-Small apps and widgets. Start with the ones included, or describe a new one.
+Anything that leaves your Mac waits for your yes.
 
-![Tools](../screenshots/tools.png)
+<picture><source srcset="../screenshots/job-dark.webp" media="(prefers-color-scheme: dark)"><img src="../screenshots/job-light.webp" alt="A job waiting for a yes before it emails"></picture>
+
+## Using your Mac
+Xeeno can work in other apps when you ask. It asks before using one, and stops for you to sign in yourself.
+
+<picture><source srcset="../screenshots/wait-dark.webp" media="(prefers-color-scheme: dark)"><img src="../screenshots/wait-light.webp" alt="A chat paused until you have signed in to a website"></picture>
+
+## Usage and limits
+See what each AI has left, what it has cost this month, and set a limit you choose.

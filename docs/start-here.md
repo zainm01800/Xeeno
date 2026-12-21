@@ -1,44 +1,39 @@
 # Get started
 
-[Back to Zeno](../README.md) · [Feature tour](feature-tour.md)
+[Back to Xeeno](../README.md) · [Feature tour](feature-tour.md)
 
 ## Install
 
 You need an Apple silicon Mac with macOS 13 or later.
 
-1. [Download Zeno](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.21/Zeno-macOS-arm64.dmg).
-2. Open the DMG and drag **Zeno** onto **Applications**.
-3. Open Zeno from Applications.
+1. [Download Xeeno](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.22/Xeeno-macOS-arm64.dmg).
+2. Open it and drag **Xeeno** onto **Applications**.
+3. Open Xeeno from Applications.
 
-If macOS says it can't check the app: after trying once, open **System Settings → Privacy & Security** and press **Open Anyway**, if you trust this copy. [Apple's guidance](https://support.apple.com/en-gb/102445)
+If macOS says it can’t check the app, go to **System Settings → Privacy & Security** and press **Open Anyway**, if you trust this copy. [Apple’s guidance](https://support.apple.com/en-gb/102445)
 
-## Your first two minutes
+## First steps
 
-![Welcome](../screenshots/welcome.png)
-
-- **Connect a model** to start chatting, or **Explore Zeno** to look around first.
-- The tour shows Today, Orbit, the sidebar, Jobs and Tools. Search **Show me around** (⌘K) to see it again.
-- **Get set up** on Today lists four first steps and can be hidden.
-
-## Connect a model
-
-**Settings → Models and accounts**
+1. Sign in with Google, GitHub or an email address. The account is free.
+2. Press **Connect an AI**.
+3. Ask something.
 
 | You have | Choose |
 | --- | --- |
-| A Claude, ChatGPT or Google plan | **Subscriptions**, then **Connect** |
-| An API key or OpenRouter account | **API and local models** |
-| A model on your Mac (Ollama, LM Studio, Apple) | **API and local models → On this Mac** |
+| A Claude, ChatGPT or Google plan | **Sign in** next to it. You sign in on that company’s own page |
+| An OpenRouter account | **Add**, then **OpenRouter** |
+| An API key | **Add**, then **An AI by key** |
+| Nothing yet | **Add**, then **One on this Mac**. It’s free |
 
-Your provider's limits, terms and billing apply.
+Your provider’s limits, terms and prices apply.
 
 ## Things to try
 
-- Ask: "Compare three venues for a one-day workshop."
-- Add a project folder and ask for a small change. It starts on **Plan only**.
-- In Orbit, type "Plan my week".
-- In **Jobs**, switch on **Morning plan**.
+- “Compare three venues for a one-day workshop.”
+- Add a project folder and ask for a small change.
+- In **Jobs**, type “give me a plan for the day at 8”.
+- In **Apps**, describe a small app you’d use.
 
 ## Update
 
-Quit Zeno, download the newest DMG, drag Zeno onto Applications and choose **Replace**. Your data stays.
+Quit Xeeno, download the newest copy, drag it onto Applications and choose **Replace**. Your chats and files stay.
