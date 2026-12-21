@@ -6,7 +6,7 @@
 
 You need an Apple silicon Mac with macOS 13 or later.
 
-1. [Download Xeeno](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.22/Xeeno-macOS-arm64.dmg).
+1. [Download Xeeno](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.22/Xeeno-macOS-arm64.dmg).
 2. Open it and drag **Xeeno** onto **Applications**.
 3. Open Xeeno from Applications.
 

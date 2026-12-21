@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/icon.png" width="96" alt="Xeeno icon"></p>
 <h1 align="center">Xeeno</h1>
 <p align="center"><b>One calm place for everything you ask AI.</b><br>Ask a question, change a website, or set a job that runs every morning, with your own files on your Mac.</p>
-<p align="center"><a href="https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.22/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
+<p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.22/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
 <p align="center"><sub>Preview 22 · Apple silicon (M1 or newer) · macOS 13 or later</sub></p>
 
 <picture><source srcset="screenshots/page-dark.webp" media="(prefers-color-scheme: dark)"><img src="screenshots/page-light.webp" alt="A chat about a coffee shop’s website, with the finished page open beside it"></picture>
@@ -19,7 +19,7 @@
 
 ## Install
 
-1. [Download the disk image](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.22/Xeeno-macOS-arm64.dmg) and open it.
+1. [Download the disk image](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.22/Xeeno-macOS-arm64.dmg) and open it.
 2. Drag **Xeeno** onto **Applications**, then open it.
 3. Apple hasn’t notarised this preview, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and press **Open Anyway** (once).
 
