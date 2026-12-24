@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/icon.png" width="96" alt="Xeeno icon"></p>
 <h1 align="center">Xeeno</h1>
 <p align="center"><b>One calm place for everything you ask AI.</b><br>Ask a question, change a website, or set a job that runs every morning, with your own files on your Mac.</p>
-<p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.23/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
+<p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.24/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
 <p align="center"><sub>Preview 23 · Apple silicon (M1 or newer) · macOS 14.5 or later</sub></p>
 
 <picture><source srcset="screenshots/page-dark.webp" media="(prefers-color-scheme: dark)"><img src="screenshots/page-light.webp" alt="A chat about a coffee shop’s website, with the finished page open beside it"></picture>
@@ -19,7 +19,7 @@
 
 ## Install
 
-1. [Download the disk image](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.23/Xeeno-macOS-arm64.dmg) and open it.
+1. [Download the disk image](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.24/Xeeno-macOS-arm64.dmg) and open it.
 2. Drag **Xeeno** onto **Applications**, then open it.
 3. Apple hasn’t notarised this preview, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and press **Open Anyway** (once).
 
@@ -27,7 +27,7 @@ Used an earlier preview, when it was called Zeno? Your chats carry over. You can
 
 ## Bring your own AI
 
-Use a Claude, ChatGPT or Google plan you already have, an API key such as OpenRouter, or a model that runs free on your Mac. You also need a free Xeeno account to sign in.
+Use a Claude, ChatGPT or Google plan you already have, an API key such as OpenRouter, or a model that runs free on your Mac. You don’t need an account.
 
 Your chats, files and settings are saved on your Mac. A cloud model receives only what your request needs. [Privacy](https://xeenoai.com/privacy)
 

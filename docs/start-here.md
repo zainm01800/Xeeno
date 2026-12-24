@@ -6,7 +6,7 @@
 
 You need an Apple silicon Mac with macOS 14.5 or later.
 
-1. [Download Xeeno](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.23/Xeeno-macOS-arm64.dmg).
+1. [Download Xeeno](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.24/Xeeno-macOS-arm64.dmg).
 2. Open it and drag **Xeeno** onto **Applications**.
 3. Open Xeeno from Applications.
 
@@ -14,9 +14,8 @@ If macOS says it can’t check the app, go to **System Settings → Privacy & Se
 
 ## First steps
 
-1. Sign in with Google, GitHub or an email address. The account is free.
-2. Press **Connect an AI**.
-3. Ask something.
+1. Press **Connect an AI**.
+2. Ask something.
 
 | You have | Choose |
 | --- | --- |
