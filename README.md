@@ -1,8 +1,8 @@
 <p align="center"><img src="screenshots/icon.png" width="88" alt="Xeeno icon"></p>
 <h1 align="center">Your AI plan ran out.<br>Xeeno finishes the job.</h1>
-<p align="center">Use the Claude, ChatGPT and Gemini plans you already pay for in one Mac app.<br>When one runs out part way, the next carries on from the same place.</p>
+<p align="center">Use the Claude, ChatGPT and Gemini plans you already pay for in one app.<br>When one runs out part way, the next carries on from the same place.</p>
 <p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.28/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="https://xeenoai.com/#film">Watch the film</a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
-<p align="center"><sub>Free, with no account · Preview 28 · Apple silicon (M1 or newer) · macOS 14.5 or later</sub></p>
+<p align="center"><sub>Free, with no account · On Mac now (Apple silicon, macOS 14.5 or later) · Windows is coming · <a href="https://xeenoai.com/app">Try it in your browser</a> · Preview 28</sub></p>
 
 <p align="center"><a href="https://xeenoai.com/#film"><picture><source media="(prefers-reduced-motion: reduce)" srcset="screenshots/done.webp"><img src="screenshots/opening.webp" width="1040" alt="Xeeno is putting 212 receipts in one sheet. Claude runs out at 172, ChatGPT carries on, and all 212 are done."></picture></a></p>
 
@@ -46,16 +46,18 @@ They’re good. But each one only has its own AI, and it stops when your plan do
 | Your plan runs out | You wait, or pay for more | Your next AI carries on, or it waits and finishes by itself |
 | You want a different AI | Start again in another app | Same chat, same place |
 | Where chats are kept | With the company | On your Mac. The AI you pick still gets what you send it |
-| On your phone | Yes | No, only on a Mac |
+| On your phone | Yes | No. Mac now, Windows is coming |
 | Checked by Apple | Yes | Not yet, so opening it the first time takes one more step |
 
-## Install
+## Install on a Mac
 
 1. [Download the disk image](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.28/Xeeno-macOS-arm64.dmg) and open it.
 2. Drag **Xeeno** onto **Applications**, then open it.
 3. Apple hasn’t checked this preview yet, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and press **Open Anyway** (once).
 
 Then press **Connect an AI**. [Get started](docs/start-here.md) has the rest.
+
+**On Windows?** A Windows version is coming, with no date yet. Until then, [use Xeeno in your browser](https://xeenoai.com/app).
 
 Used an earlier preview, when it was called Zeno? Your chats carry over. You can delete the old Zeno app.
 
