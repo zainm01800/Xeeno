@@ -1,34 +1,68 @@
-<p align="center"><img src="screenshots/icon.png" width="96" alt="Xeeno icon"></p>
-<h1 align="center">Xeeno</h1>
-<p align="center"><b>One calm place for everything you ask AI.</b><br>Ask a question, change a website, or set a job that runs every morning, with your own files on your Mac.</p>
-<p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.26/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
-<p align="center"><sub>Preview 26 · Apple silicon (M1 or newer) · macOS 14.5 or later</sub></p>
+<p align="center"><img src="screenshots/icon.png" width="88" alt="Xeeno icon"></p>
+<h1 align="center">Your AI plan ran out.<br>Xeeno finishes the job.</h1>
+<p align="center">Use the Claude, ChatGPT and Gemini plans you already pay for in one Mac app.<br>When one runs out part way, the next carries on from the same place.</p>
+<p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.26/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="https://xeenoai.com/#film">Watch the film</a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
+<p align="center"><sub>Free, with no account · Preview 26 · Apple silicon (M1 or newer) · macOS 14.5 or later</sub></p>
 
-<picture><source srcset="screenshots/page-dark.webp" media="(prefers-color-scheme: dark)"><img src="screenshots/page-light.webp" alt="A chat about a coffee shop’s website, with the finished page open beside it"></picture>
+<p align="center"><a href="https://xeenoai.com/#film"><picture><source media="(prefers-reduced-motion: reduce)" srcset="screenshots/done.webp"><img src="screenshots/opening.webp" width="1040" alt="Xeeno is putting 212 receipts in one sheet. Claude runs out at 172, ChatGPT carries on, and all 212 are done."></picture></a></p>
 
 ## What it does
 
-- **Chats and projects.** Ask anything, or point it at a folder. You see every file it changed and can undo it.
-- **Jobs.** Say what you want done and when. Anything that leaves your Mac, like an email, waits for your yes.
-- **Notes, Mail and small apps.** Describe an app in plain words and use it straight away.
-- **Your choice of AI.** Switch part way through a chat, and see what each one has used and what is left.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/every.webp" alt="The list of AIs, with what each plan has left"><br><b>Every AI you already pay for</b><br>Your Claude, ChatGPT and Gemini plans, about 50 more by key, or a free model on your Mac. Switch in the middle of a chat and carry on.</td>
+<td width="50%" valign="top"><img src="screenshots/ask.webp" alt="A question about an electricity bill, answered beside the bill"><br><b>Ask about anything on your screen</b><br>Press ⌥ Space in any app. It reads what’s in front of you and answers beside it.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/live.webp" alt="Live has added up an orders sheet, written an email and is asking whether to send it"><br><b>Say it, and your Mac does it</b><br>It opens the apps and does the clicking and typing. It asks before it sends anything.</td>
+<td width="50%" valign="top"><img src="screenshots/talk.webp" alt="Spoken words with the hesitations crossed out, about to be typed into an email"><br><b>Hold a key. Just talk</b><br>Change your mind half way and it types what you meant. Off until you turn it on.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/jobs.webp" alt="The list of jobs, showing which days each one worked"><br><b>Hand it over once</b><br>It’s done every Monday, every half hour or once on Friday, while Xeeno is open. If one stops, it says why.</td>
+<td width="50%" valign="top"><img src="screenshots/made.webp" alt="A small coffee timer that Xeeno made"><br><b>Need a tool? Ask for it</b><br>Say what it should do. It makes a small app you can use straight away and keep.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/ready.webp" alt="The ready-made apps"><br><b>35 more, ready to use</b><br>Budgets, habits, invoices, shopping lists and others. Adding one uses no AI at all.</td>
+<td width="50%" valign="top"><img src="screenshots/undo.webp" alt="A change to a website, undone"><br><b>It can change your files. And put them back</b><br>See every file it changed, and undo it with one press.</td>
+</tr>
+</table>
 
-| A job that needs you | A plain answer |
-| --- | --- |
-| <picture><source srcset="screenshots/job-dark.webp" media="(prefers-color-scheme: dark)"><img src="screenshots/job-light.webp" alt="A job that has written an order email and is waiting for a yes"></picture> | <picture><source srcset="screenshots/van-dark.webp" media="(prefers-color-scheme: dark)"><img src="screenshots/van-light.webp" alt="A chat comparing three vans in a small table"></picture> |
+**And the smaller things**
+
+- **Fix my writing.** One key puts the spelling and grammar right, in any app.
+- **Notes from your calls.** Nothing joins the call. The words are written down on your Mac and your AI sums them up. Off until you turn it on.
+- **Your other apps.** Connect Notion, Linear, GitHub and others, and say what each may do.
+- **Your code.** Give it a folder. See every change it makes, line by line.
+- **Your old chats.** Bring them from ChatGPT, Claude, Claude Code and Codex.
+- **Apps it never looks at.** Password apps always, and any you add.
+
+## Why not just use their own apps?
+
+They’re good. But each one only has its own AI, and it stops when your plan does.
+
+| | Their own apps | Xeeno |
+| --- | --- | --- |
+| AIs you can use | That company’s | Claude, ChatGPT, Gemini and about 50 more |
+| Your plan runs out | You wait, or pay for more | Your next AI carries on, or it waits and finishes by itself |
+| You want a different AI | Start again in another app | Same chat, same place |
+| Where chats are kept | With the company | On your Mac. The AI you pick still gets what you send it |
+| On your phone | Yes | No, only on a Mac |
+| Checked by Apple | Yes | Not yet, so opening it the first time takes one more step |
 
 ## Install
 
 1. [Download the disk image](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.26/Xeeno-macOS-arm64.dmg) and open it.
 2. Drag **Xeeno** onto **Applications**, then open it.
-3. Apple hasn’t notarised this preview, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and press **Open Anyway** (once).
+3. Apple hasn’t checked this preview yet, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and press **Open Anyway** (once).
+
+Then press **Connect an AI**. [Get started](docs/start-here.md) has the rest.
 
 Used an earlier preview, when it was called Zeno? Your chats carry over. You can delete the old Zeno app.
 
-## Bring your own AI
+## Your things stay yours
 
-Use a Claude, ChatGPT or Google plan you already have, an API key such as OpenRouter, or a model that runs free on your Mac. You don’t need an account.
+Your chats, files and settings are saved on your Mac, and your keys are kept in the macOS Keychain. An online AI receives what your request needs. A model on your Mac needs no internet. There’s no usage tracking. [Privacy](https://xeenoai.com/privacy)
 
-Your chats, files and settings are saved on your Mac. A cloud model receives only what your request needs. [Privacy](https://xeenoai.com/privacy)
+You sign in with each company’s own program, so Xeeno never sees your password. Your plan’s own rules and limits still apply.
 
-<sub>The pictures show made-up content. A new install starts empty.</sub>
+<sub>Everything in the pictures is made up, and some of the film is sped up. This page has the downloads and guides, not the source code. Product names and logos belong to their owners and are used only to identify them. No endorsement is implied. Questions: support@xeenoai.com</sub>
