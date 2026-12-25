@@ -1,8 +1,8 @@
 <p align="center"><img src="screenshots/icon.png" width="88" alt="Xeeno icon"></p>
 <h1 align="center">Your AI plan ran out.<br>Xeeno finishes the job.</h1>
 <p align="center">Use the Claude, ChatGPT and Gemini plans you already pay for in one app.<br>When one runs out part way, the next carries on from the same place.</p>
-<p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.28/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="https://xeenoai.com/#film">Watch the film</a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
-<p align="center"><sub>Free, with no account · On Mac now (Apple silicon, macOS 14.5 or later) · Windows is coming · <a href="https://xeenoai.com/app">Try it in your browser</a> · Preview 28</sub></p>
+<p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.29/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="https://xeenoai.com/#film">Watch the film</a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
+<p align="center"><sub>Free, with no account · On Mac now (Apple silicon, macOS 14.5 or later) · Windows is coming · <a href="https://xeenoai.com/app">Try it in your browser</a> · Preview 29</sub></p>
 
 <p align="center"><a href="https://xeenoai.com/#film"><picture><source media="(prefers-reduced-motion: reduce)" srcset="screenshots/done.webp"><img src="screenshots/opening.webp" width="1040" alt="Xeeno is putting 212 receipts in one sheet. Claude runs out at 172, ChatGPT carries on, and all 212 are done."></picture></a></p>
 
@@ -51,7 +51,7 @@ They’re good. But each one only has its own AI, and it stops when your plan do
 
 ## Install on a Mac
 
-1. [Download the disk image](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.28/Xeeno-macOS-arm64.dmg) and open it.
+1. [Download the disk image](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.29/Xeeno-macOS-arm64.dmg) and open it.
 2. Drag **Xeeno** onto **Applications**, then open it.
 3. Apple hasn’t checked this preview yet, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and press **Open Anyway** (once).
 

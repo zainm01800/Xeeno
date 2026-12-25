@@ -6,7 +6,7 @@
 
 You need an Apple silicon Mac (M1 or newer) with macOS 14.5 or later. A Windows version is coming. Until then, [use Xeeno in your browser](https://xeenoai.com/app).
 
-1. [Download Xeeno](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.28/Xeeno-macOS-arm64.dmg).
+1. [Download Xeeno](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.29/Xeeno-macOS-arm64.dmg).
 2. Open it and drag **Xeeno** onto **Applications**.
 3. Open Xeeno from Applications.
 
