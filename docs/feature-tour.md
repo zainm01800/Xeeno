@@ -15,7 +15,7 @@ See what each plan has left, when it’s back, and at what time it runs out if y
 ## Ask about your screen
 Press <kbd>⌥</kbd> <kbd>Space</kbd> in any app. The picture and words stay on your Mac until you ask. Press a number in the answer and it shows you where it found it.
 
-<img src="../screenshots/ask.webp" width="860" alt="A question about an electricity bill, answered beside the bill">
+<img src="../screenshots/ask.webp" width="860" alt="A question about an electricity bill, answered from the bill on the screen">
 
 ## Live
 Say what you want done. Xeeno opens the apps and does the clicking and typing, and asks before it sends, pays or deletes. Many everyday requests are remembered, so next time is instant and uses none of your plan.

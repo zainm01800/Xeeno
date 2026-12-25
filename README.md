@@ -1,8 +1,8 @@
 <p align="center"><img src="screenshots/icon.png" width="88" alt="Xeeno icon"></p>
 <h1 align="center">Your AI plan ran out.<br>Xeeno finishes the job.</h1>
 <p align="center">Use the Claude, ChatGPT and Gemini plans you already pay for in one Mac app.<br>When one runs out part way, the next carries on from the same place.</p>
-<p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.26/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="https://xeenoai.com/#film">Watch the film</a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
-<p align="center"><sub>Free, with no account · Preview 26 · Apple silicon (M1 or newer) · macOS 14.5 or later</sub></p>
+<p align="center"><a href="https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.27/Xeeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="https://xeenoai.com/#film">Watch the film</a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a> · <a href="https://xeenoai.com">xeenoai.com</a></p>
+<p align="center"><sub>Free, with no account · Preview 27 · Apple silicon (M1 or newer) · macOS 14.5 or later</sub></p>
 
 <p align="center"><a href="https://xeenoai.com/#film"><picture><source media="(prefers-reduced-motion: reduce)" srcset="screenshots/done.webp"><img src="screenshots/opening.webp" width="1040" alt="Xeeno is putting 212 receipts in one sheet. Claude runs out at 172, ChatGPT carries on, and all 212 are done."></picture></a></p>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td width="50%" valign="top"><img src="screenshots/every.webp" alt="The list of AIs, with what each plan has left"><br><b>Every AI you already pay for</b><br>Your Claude, ChatGPT and Gemini plans, about 50 more by key, or a free model on your Mac. Switch in the middle of a chat and carry on.</td>
-<td width="50%" valign="top"><img src="screenshots/ask.webp" alt="A question about an electricity bill, answered beside the bill"><br><b>Ask about anything on your screen</b><br>Press ⌥ Space in any app. It reads what’s in front of you and answers beside it.</td>
+<td width="50%" valign="top"><img src="screenshots/ask.webp" alt="A question about an electricity bill, answered from the bill on the screen"><br><b>Ask about anything on your screen</b><br>Press ⌥ Space in any app. One slim line opens, reads what’s in front of you and answers there.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="screenshots/live.webp" alt="Live has added up an orders sheet, written an email and is asking whether to send it"><br><b>Say it, and your Mac does it</b><br>It opens the apps and does the clicking and typing. It asks before it sends anything.</td>
@@ -51,7 +51,7 @@ They’re good. But each one only has its own AI, and it stops when your plan do
 
 ## Install
 
-1. [Download the disk image](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.26/Xeeno-macOS-arm64.dmg) and open it.
+1. [Download the disk image](https://github.com/zainm01800/Xeeno/releases/download/v3.0.0-preview.27/Xeeno-macOS-arm64.dmg) and open it.
 2. Drag **Xeeno** onto **Applications**, then open it.
 3. Apple hasn’t checked this preview yet, so macOS may block it. If it does, go to **System Settings → Privacy & Security** and press **Open Anyway** (once).
 
